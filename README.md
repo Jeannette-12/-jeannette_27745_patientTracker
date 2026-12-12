@@ -51,6 +51,10 @@ Healthcare facilities often face challenges in managing patient appointments and
   - [PDB Creation](screenshots/pdb_creation.png)
   - [Tablespaces](screenshots/tablespaces.png)
   - [Admin User](screenshots/admin_user_creation.png)
+  -   - [Tables Created](screenshots/tables_creation.png)
+  - [Trigger Status](screenshots/triggers_created.png)
+  - [Audit Log Success](screenshots/audit_log_success.png)
+  - [Procedure Test](screenshots/procedure_test.png)
 
 ## 8. SQL Code and Implementation
 All SQL files are located in the `sql/` folder:
