@@ -71,6 +71,8 @@ All SQL files are located in the `sql/` folder:
 - **Option chosen:** Analytics Dashboard
 - **Tool:** Power BI (Planned)
 - **Description:** A live dashboard connected directly to the Oracle PDB to show daily appointment counts, missed appointment rates, and active patients by department.
+- - **Screenshot:** [View Dashboard](screenshots/innovation_dashboard.png)
+  - http://localhost:8501/
 
 ## 10. References (APA)
 1. Oracle. (2023). Oracle Database PL/SQL Language Reference.
