@@ -1,0 +1,22 @@
+--- switch to the new pdb
+ALTER SESSION SET CONTAINER = JE_PDB_27745;
+
+--- Create Data Tablespace
+CREATE TABLESPACE patient_data
+  DATAFILE 'C:\DBHOME\ORADATA\ORCL\JE_PDB_27745\patient_data01.dbf'
+  SIZE 200M AUTOEXTEND ON NEXT 50M MAXSIZE UNLIMITED;
+
+--- Create Index Tablespace
+CREATE TABLESPACE patient_idx
+  DATAFILE 'C:\DBHOME\ORADATA\ORCL\JE_PDB_27745\patient_idx01.dbf'
+  SIZE 100M AUTOEXTEND ON NEXT 25M MAXSIZE UNLIMITED;
+
+--- Create Temp Tablespace
+CREATE TEMPORARY TABLESPACE patient_temp
+TEMPFILE 'C:\DBHOME\ORADATA\ORCL\JE_PDB_27745\temp01.dbf'
+SIZE 100M AUTOEXTEND ON NEXT 25M;
+
+--- Set default tablespace for admin user
+ALTER USER jeannette_admin
+DEFAULT TABLESPACE patient_data
+TEMPORARY TABLESPACE patient_temp;
